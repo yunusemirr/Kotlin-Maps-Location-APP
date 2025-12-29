@@ -36,7 +36,7 @@
         -->
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyAfm8-Oa1gspdRgN_LTtKew1C86OrrOMNQ" />
+            android:value="*****************************" />
 
         <activity
             android:name=".view.MapsActivity"
